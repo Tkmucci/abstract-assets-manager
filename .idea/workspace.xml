@@ -1,14 +1,138 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AIDiffSettings">
+    <option name="showAIDiff" value="false" />
+  </component>
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="86bdd6f6-5f2e-4503-bfc6-dd2dd2e83aa0" name="Changes" comment="5th Commit: added all the required properties in the Vehicle class." />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.000067722857383" />
+      <entry key="MS500" value="1.1626785572517253" />
+      <entry key="S2" value="2.6489551015495825" />
+      <entry key="S5" value="5.681827706566267" />
+      <entry key="S10" value="9.044963005114901" />
+      <entry key="S30" value="15.147624155696873" />
+      <entry key="S60" value="19.064831575686082" />
+      <entry key="M2" value="28.09961521370137" />
+      <entry key="M5" value="61.8535676680251" />
+      <entry key="M10" value="97.03511630601704" />
+      <entry key="M15" value="115.42472526730387" />
+      <entry key="M30" value="138.88729795957306" />
+      <entry key="H1" value="152.99491211755137" />
+      <entry key="H2" value="160.74364196720606" />
+      <entry key="H4" value="164.80615265639196" />
+      <entry key="D1" value="168.2917101438767" />
+      <entry key="W1" value="168.89858501968368" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="7.014773836158513E-217" />
+      <entry key="S2" value="9.151778876834064E-55" />
+      <entry key="S5" value="2.4425124515302185E-22" />
+      <entry key="S10" value="1.6916981259957602E-11" />
+      <entry key="S30" value="3.7227743179972744E-4" />
+      <entry key="S60" value="0.033268319411582" />
+      <entry key="M2" value="0.39796241446291997" />
+      <entry key="M5" value="2.0599504950586573" />
+      <entry key="M10" value="3.728964650719575" />
+      <entry key="M15" value="4.578804000425166" />
+      <entry key="M30" value="5.6474294642344205" />
+      <entry key="H1" value="6.283358818694937" />
+      <entry key="H2" value="6.630900419696575" />
+      <entry key="H4" value="6.812663424769076" />
+      <entry key="D1" value="6.9683820855172005" />
+      <entry key="W1" value="6.995473370288616" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.024926386091138772" />
+      <entry key="MS500" value="0.6394648209858198" />
+      <entry key="S2" value="2.4786744029328043" />
+      <entry key="S5" value="5.603778789559032" />
+      <entry key="S10" value="8.977366407592346" />
+      <entry key="S30" value="15.071024044614362" />
+      <entry key="S60" value="19.035764106480837" />
+      <entry key="M2" value="28.443908150452256" />
+      <entry key="M5" value="63.8542690873712" />
+      <entry key="M10" value="100.71183769095158" />
+      <entry key="M15" value="119.96031918768112" />
+      <entry key="M30" value="144.50758748853792" />
+      <entry key="H1" value="159.262993636683" />
+      <entry key="H2" value="167.36642867908662" />
+      <entry key="H4" value="171.61463387096205" />
+      <entry key="D1" value="175.25937719592812" />
+      <entry key="W1" value="175.8939557936924" />
+    </decayedShown>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="ProjectErrors" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 1,
+  "fromUser": false
+}]]></component>
   <component name="ProjectId" id="3Dvmn9vE0BFGF7C3UvAr6wPfl2w" />
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;project.structure.last.edited&quot;: &quot;SDK Location&quot;,
-    &quot;project.structure.proportion&quot;: &quot;0.17&quot;,
-    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;application.passwordSafe&quot;
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "cidr.known.project.marker": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "dart.analysis.tool.window.visible": "false",
+    "git-widget-placeholder": "main",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "SDK Location",
+    "project.structure.proportion": "0.17",
+    "project.structure.side.proportion": "0.0",
+    "settings.editor.selected.configurable": "trusted.hosts",
+    "show.migrate.to.gradle.popup": "false",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
+  <component name="QodanaIsSelectedPersistenceService">
+    <option name="selectedOrLoading" value="true" />
+  </component>
   <component name="RunManager">
     <configuration default="true" type="AppleRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" IS_LOCATION_SIMULATION_SUPPORTED="false" IS_LOCATION_SIMULATION_ALLOWED="true" APPLICATION_LANGUAGE="IDELaunchSchemeLanguageUseSystemLanguage" APPLICATION_REGION="" DEVELOPMENT_TEAM="" MAKE_ACTIVE="TRUE" SHOULD_DEBUG_EXTENSIONS="false">
       <embedded_app_extension_list />
@@ -16,5 +140,76 @@
         <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
       </method>
     </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-37e91769500f-intellij.indexing.shared.core-IU-261.24374.151" />
+        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-IU-261.24374.151" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="86bdd6f6-5f2e-4503-bfc6-dd2dd2e83aa0" name="Changes" comment="" />
+      <created>1779171083329</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1779171083329</updated>
+      <workItem from="1779171084359" duration="1150000" />
+    </task>
+    <task id="LOCAL-00001" summary="Initial Commit: created the required classes. Added the required methods to Asset class.">
+      <option name="closed" value="true" />
+      <created>1779171401687</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1779171401687</updated>
+    </task>
+    <task id="LOCAL-00002" summary="2nd Commit: added the constructure and properties to the House class.">
+      <option name="closed" value="true" />
+      <created>1779171713938</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1779171713938</updated>
+    </task>
+    <task id="LOCAL-00003" summary="3rd Commit: added all the getters and setters methods in the House class.">
+      <option name="closed" value="true" />
+      <created>1779171778069</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1779171778069</updated>
+    </task>
+    <task id="LOCAL-00004" summary="4th Commit: added the overridden getValue method.">
+      <option name="closed" value="true" />
+      <created>1779171898223</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1779171898223</updated>
+    </task>
+    <task id="LOCAL-00005" summary="5th Commit: added all the required properties in the Vehicle class.">
+      <option name="closed" value="true" />
+      <created>1779172189870</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1779172189870</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Initial Commit: created the required classes. Added the required methods to Asset class." />
+    <MESSAGE value="2nd Commit: added the constructure and properties to the House class." />
+    <MESSAGE value="3rd Commit: added all the getters and setters methods in the House class." />
+    <MESSAGE value="4th Commit: added the overridden getValue method." />
+    <MESSAGE value="5th Commit: added all the required properties in the Vehicle class." />
+    <option name="LAST_COMMIT_MESSAGE" value="5th Commit: added all the required properties in the Vehicle class." />
   </component>
 </project>
