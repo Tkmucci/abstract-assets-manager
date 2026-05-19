@@ -7,8 +7,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="86bdd6f6-5f2e-4503-bfc6-dd2dd2e83aa0" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    <list default="true" id="86bdd6f6-5f2e-4503-bfc6-dd2dd2e83aa0" name="Changes" comment="15th Commit: Added the instance of House and Vehicle and a counter to count all the assets' total number.">
       <change beforePath="$PROJECT_DIR$/src/main/java/com/pluralsight/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/pluralsight/Main.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -36,61 +35,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000000000009248" />
-      <entry key="S2" value="1.0010299189223248" />
-      <entry key="S5" value="1.082720076102461" />
-      <entry key="S10" value="1.511874986965858" />
-      <entry key="S30" value="5.338028055960512" />
-      <entry key="S60" value="10.403404735145825" />
-      <entry key="M2" value="16.34126494282812" />
-      <entry key="M5" value="28.700717165862546" />
-      <entry key="M10" value="47.92295416804362" />
-      <entry key="M15" value="62.65712876060582" />
-      <entry key="M30" value="87.73467300930412" />
-      <entry key="H1" value="107.75038402736372" />
-      <entry key="H2" value="128.51688965689277" />
-      <entry key="H4" value="176.62545013280848" />
-      <entry key="D1" value="356.6025054672303" />
-      <entry key="W1" value="423.9837633236302" />
+      <entry key="MS100" value="2.3594707820750723E-77" />
+      <entry key="MS500" value="4.726753141249609E-16" />
+      <entry key="S2" value="1.483976843533435E-4" />
+      <entry key="S5" value="0.03323841816470087" />
+      <entry key="S10" value="0.23373089601054375" />
+      <entry key="S30" value="0.9841898090821888" />
+      <entry key="S60" value="1.8514449124620265" />
+      <entry key="M2" value="4.600972529456458" />
+      <entry key="M5" value="16.238570699717396" />
+      <entry key="M10" value="36.15085169159398" />
+      <entry key="M15" value="52.55123408703305" />
+      <entry key="M30" value="82.55601359559061" />
+      <entry key="H1" value="107.76984090799924" />
+      <entry key="H2" value="132.0864167772223" />
+      <entry key="H4" value="181.88974471361536" />
+      <entry key="D1" value="364.35027882795447" />
+      <entry key="W1" value="432.77117202591614" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="2.186059758425001E-51" />
-      <entry key="MS500" value="7.377893908615364E-11" />
-      <entry key="S2" value="0.002930779205628095" />
-      <entry key="S5" value="0.09700480357349466" />
-      <entry key="S10" value="0.31145594203911475" />
-      <entry key="S30" value="0.6790968843286539" />
-      <entry key="S60" value="0.887209092201351" />
-      <entry key="M2" value="1.452012481383566" />
-      <entry key="M5" value="3.7185634711407527" />
-      <entry key="M10" value="7.093261553350893" />
-      <entry key="M15" value="9.600647742543835" />
-      <entry key="M30" value="14.318433737485051" />
-      <entry key="H1" value="19.670494339367604" />
-      <entry key="H2" value="26.09823211541634" />
-      <entry key="H4" value="36.498274693975155" />
-      <entry key="D1" value="67.8296243959362" />
-      <entry key="W1" value="78.88411618965782" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000003448566206" />
+      <entry key="S5" value="1.0026004914448752" />
+      <entry key="S10" value="1.0509995526195761" />
+      <entry key="S30" value="1.3963705769928139" />
+      <entry key="S60" value="1.8398983133844014" />
+      <entry key="M2" value="2.569478843373817" />
+      <entry key="M5" value="4.563809469685994" />
+      <entry key="M10" value="7.859390046138656" />
+      <entry key="M15" value="10.573633897341026" />
+      <entry key="M30" value="15.961870346549194" />
+      <entry key="H1" value="22.01687649189719" />
+      <entry key="H2" value="28.992200757759807" />
+      <entry key="H4" value="39.725056904861354" />
+      <entry key="D1" value="71.59097954643471" />
+      <entry key="W1" value="82.84448815321029" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="2.2465518814083848E-4" />
-      <entry key="MS500" value="0.18633879838465323" />
-      <entry key="S2" value="0.6600850793546442" />
-      <entry key="S5" value="1.0058021520163418" />
-      <entry key="S10" value="1.7039598324742076" />
-      <entry key="S30" value="5.955594513681085" />
-      <entry key="S60" value="11.250898429312786" />
-      <entry key="M2" value="17.754770032038117" />
-      <entry key="M5" value="32.37028753966239" />
-      <entry key="M10" value="54.96562308786454" />
-      <entry key="M15" value="72.21128209615274" />
-      <entry key="M30" value="102.01857574104794" />
-      <entry key="H1" value="127.39803692395685" />
-      <entry key="H2" value="154.60046802931123" />
-      <entry key="H4" value="213.11342444148363" />
-      <entry key="D1" value="424.4287931341111" />
-      <entry key="W1" value="502.86731938350533" />
+      <entry key="MS100" value="8.280055709519481E-5" />
+      <entry key="MS500" value="0.1526183140836418" />
+      <entry key="S2" value="0.6250580687557875" />
+      <entry key="S5" value="0.8489384688820545" />
+      <entry key="S10" value="1.1371895303896586" />
+      <entry key="S30" value="2.2697685871170648" />
+      <entry key="S60" value="3.6111532350427393" />
+      <entry key="M2" value="7.113099492189586" />
+      <entry key="M5" value="20.75619871967937" />
+      <entry key="M10" value="43.963930987507766" />
+      <entry key="M15" value="63.080745980993385" />
+      <entry key="M30" value="98.48304105119277" />
+      <entry key="H1" value="129.76284042671523" />
+      <entry key="H2" value="161.06311665220392" />
+      <entry key="H4" value="221.60398740770128" />
+      <entry key="D1" value="435.93781166487855" />
+      <entry key="W1" value="515.6150829502329" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -176,7 +175,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1779171083329</updated>
-      <workItem from="1779171084359" duration="9232000" />
+      <workItem from="1779171084359" duration="9618000" />
     </task>
     <task id="LOCAL-00001" summary="Initial Commit: created the required classes. Added the required methods to Asset class.">
       <option name="closed" value="true" />
@@ -290,7 +289,15 @@
       <option name="project" value="LOCAL" />
       <updated>1779209702865</updated>
     </task>
-    <option name="localTasksCounter" value="15" />
+    <task id="LOCAL-00015" summary="15th Commit: Added the instance of House and Vehicle and a counter to count all the assets' total number.">
+      <option name="closed" value="true" />
+      <created>1779210677097</created>
+      <option name="number" value="00015" />
+      <option name="presentableId" value="LOCAL-00015" />
+      <option name="project" value="LOCAL" />
+      <updated>1779210677097</updated>
+    </task>
+    <option name="localTasksCounter" value="16" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -311,6 +318,7 @@
     <MESSAGE value="12th Commit: changed the Main method name from main to Main." />
     <MESSAGE value="13th Commit: added a new improved addHouses() method to make my code look clean and nicer." />
     <MESSAGE value="14th Commit: added a new improved addVehicles() method to make my code look clean and nicer." />
-    <option name="LAST_COMMIT_MESSAGE" value="14th Commit: added a new improved addVehicles() method to make my code look clean and nicer." />
+    <MESSAGE value="15th Commit: Added the instance of House and Vehicle and a counter to count all the assets' total number." />
+    <option name="LAST_COMMIT_MESSAGE" value="15th Commit: Added the instance of House and Vehicle and a counter to count all the assets' total number." />
   </component>
 </project>

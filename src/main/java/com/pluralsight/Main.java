@@ -12,6 +12,8 @@ public class Main {
         addVehicles();
 
         int counter = 1;
+        int houseCounter = 1;
+        int vehicleCounter = 1;
 
         System.out.println("Asset Description: ");
 
@@ -19,14 +21,21 @@ public class Main {
 
             if (asset instanceof House) {
 
-                System.out.println(counter + ". " + asset.getDescription());
+                if ( houseCounter == 1) {
+                    System.out.println("\nHouses");
+                }
+                System.out.println(houseCounter + ". " + asset.getDescription());
+                houseCounter++;
 
             }
 
             if (asset instanceof Vehicle) {
 
-                System.out.println(counter + ". " + asset.getDescription());
-
+                if ( vehicleCounter == 1) {
+                    System.out.println("\nVehicles");
+                }
+                System.out.println(vehicleCounter + ". " + asset.getDescription());
+                vehicleCounter++;
             }
 
             counter++;
