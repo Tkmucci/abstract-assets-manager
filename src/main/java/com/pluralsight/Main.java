@@ -11,9 +11,27 @@ public class Main {
         addHouses();
         addVehicles();
 
+        int counter = 1;
+
+        System.out.println("Asset Description: ");
+
         for (Asset asset : assets) {
-            System.out.println(asset.getDescription());
+
+            if (asset instanceof House) {
+
+                System.out.println(counter + ". " + asset.getDescription());
+
+            }
+
+            if (asset instanceof Vehicle) {
+
+                System.out.println(counter + ". " + asset.getDescription());
+
+            }
+
+            counter++;
         }
+        System.out.println("Total assets: " + (counter - 1));
     }
 
     //my new improved addHouses() method to add new houses to the list of houses
@@ -30,7 +48,18 @@ public class Main {
                 12
         );
 
+        House myHouse2 = new House(
+                "Beach House",
+                "01-02-2025",
+                255789.99,
+                "123 Main St, Houston, TX, 89975",
+                1,
+                2700,
+                12
+        );
+
         assets.add(myHouse);
+        assets.add(myHouse2);
     }
 
     //my new improved addVehicle() method to add new vehicle to the list of vehicles
@@ -38,15 +67,25 @@ public class Main {
 
         Vehicle myVehicle = new Vehicle(
 
-                "My first Vehicle",
+                "Chevrolet Trax",
                 2025,
                 20,
-                "Chevrolet Trax",
+                "My first Vehicle",
                 "08-01-2025",
                 33789.99
         );
 
+        Vehicle myVehicle2 = new Vehicle(
+                "Ford Escape",
+                2018,
+                50000,
+                "lil Bro's car",
+                "08-01-2023",
+                31254.98
+        );
+
         assets.add(myVehicle);
+        assets.add(myVehicle2);
     }
 
 }
