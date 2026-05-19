@@ -30,6 +30,7 @@ public class Vehicle extends Asset {
     }
 
     public int getYear() {
+
         return year;
     }
 
