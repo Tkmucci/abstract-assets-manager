@@ -9,7 +9,7 @@ public class Main {
     public static void main(String[] args) {
 
         addHouses();
-
+        addVehicles();
 
         for (Asset asset : assets) {
             System.out.println(asset.getDescription());
@@ -31,7 +31,22 @@ public class Main {
         );
 
         assets.add(myHouse);
+    }
 
+    //my new improved addVehicle() method to add new vehicle to the list of vehicles
+    static void addVehicles() {
+
+        Vehicle myVehicle = new Vehicle(
+
+                "My first Vehicle",
+                2025,
+                20,
+                "Chevrolet Trax",
+                "08-01-2025",
+                33789.99
+        );
+
+        assets.add(myVehicle);
     }
 
 }
