@@ -15,6 +15,12 @@ public class Vehicle extends Asset {
         this.odometer = odometer;
     }
 
+    @Override
+    public double getValue(){
+
+        return this.originalCost;
+    }
+
     public String getMakeModel() {
         return makeModel;
     }
