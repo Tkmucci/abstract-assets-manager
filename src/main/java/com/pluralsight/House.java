@@ -17,6 +17,12 @@ public class House extends Asset{
         this.lotSize = lotSize;
     }
 
+    @Override
+    public double getValue(){
+
+        return this.originalCost;
+    }
+
     public String getAddress() {
         return address;
     }
