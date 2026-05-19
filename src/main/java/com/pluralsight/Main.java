@@ -2,7 +2,7 @@ package com.pluralsight;
 
 import java.util.ArrayList;
 
-public class main {
+public class Main {
 
     static House myHouse = new House("","",0.00,"",0,0,0);
     static House myHouse2 = new House("","",0.00,"",0,0,0);
