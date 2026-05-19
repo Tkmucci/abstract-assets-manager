@@ -7,13 +7,17 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="86bdd6f6-5f2e-4503-bfc6-dd2dd2e83aa0" name="Changes" comment="5th Commit: added all the required properties in the Vehicle class." />
+    <list default="true" id="86bdd6f6-5f2e-4503-bfc6-dd2dd2e83aa0" name="Changes" comment="7th Commit: added the overridden method in the Vehicle class.">
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/pluralsight/main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="12" />
     <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
   </component>
   <component name="FileTemplateManagerImpl">
@@ -32,61 +36,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.000067722857383" />
-      <entry key="MS500" value="1.1626785572517253" />
-      <entry key="S2" value="2.6489551015495825" />
-      <entry key="S5" value="5.681827706566267" />
-      <entry key="S10" value="9.044963005114901" />
-      <entry key="S30" value="15.147624155696873" />
-      <entry key="S60" value="19.064831575686082" />
-      <entry key="M2" value="28.09961521370137" />
-      <entry key="M5" value="61.8535676680251" />
-      <entry key="M10" value="97.03511630601704" />
-      <entry key="M15" value="115.42472526730387" />
-      <entry key="M30" value="138.88729795957306" />
-      <entry key="H1" value="152.99491211755137" />
-      <entry key="H2" value="160.74364196720606" />
-      <entry key="H4" value="164.80615265639196" />
-      <entry key="D1" value="168.2917101438767" />
-      <entry key="W1" value="168.89858501968368" />
+      <entry key="MS100" value="2.204607563603368E-104" />
+      <entry key="MS500" value="1.856377391674261E-21" />
+      <entry key="S2" value="6.64861464958237E-6" />
+      <entry key="S5" value="0.009932849809718607" />
+      <entry key="S10" value="0.13048389195540125" />
+      <entry key="S30" value="1.03728915046443" />
+      <entry key="S60" value="3.4947513967344443" />
+      <entry key="M2" value="8.809067412564888" />
+      <entry key="M5" value="24.8011913836919" />
+      <entry key="M10" value="59.173455983484395" />
+      <entry key="M15" value="89.82393227570334" />
+      <entry key="M30" value="145.87163175240056" />
+      <entry key="H1" value="190.34928193617085" />
+      <entry key="H2" value="218.6371176622047" />
+      <entry key="H4" value="234.62717864145583" />
+      <entry key="D1" value="249.003230605681" />
+      <entry key="W1" value="251.5693373592706" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="7.014773836158513E-217" />
-      <entry key="S2" value="9.151778876834064E-55" />
-      <entry key="S5" value="2.4425124515302185E-22" />
-      <entry key="S10" value="1.6916981259957602E-11" />
-      <entry key="S30" value="3.7227743179972744E-4" />
-      <entry key="S60" value="0.033268319411582" />
-      <entry key="M2" value="0.39796241446291997" />
-      <entry key="M5" value="2.0599504950586573" />
-      <entry key="M10" value="3.728964650719575" />
-      <entry key="M15" value="4.578804000425166" />
-      <entry key="M30" value="5.6474294642344205" />
-      <entry key="H1" value="6.283358818694937" />
-      <entry key="H2" value="6.630900419696575" />
-      <entry key="H4" value="6.812663424769076" />
-      <entry key="D1" value="6.9683820855172005" />
-      <entry key="W1" value="6.995473370288616" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000007301540395" />
+      <entry key="S2" value="1.0354637455824096" />
+      <entry key="S5" value="1.4118912259735046" />
+      <entry key="S10" value="2.1532193069762853" />
+      <entry key="S30" value="3.873856177751922" />
+      <entry key="S60" value="5.058866619694854" />
+      <entry key="M2" value="7.089147324092142" />
+      <entry key="M5" value="12.572062383103207" />
+      <entry key="M10" value="18.520026477933822" />
+      <entry key="M15" value="22.153300952717213" />
+      <entry key="M30" value="27.54230186745915" />
+      <entry key="H1" value="31.267904029966907" />
+      <entry key="H2" value="33.48845982312424" />
+      <entry key="H4" value="34.70501666853896" />
+      <entry key="D1" value="35.77846182411023" />
+      <entry key="W1" value="35.96820835656193" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.024926386091138772" />
-      <entry key="MS500" value="0.6394648209858198" />
-      <entry key="S2" value="2.4786744029328043" />
-      <entry key="S5" value="5.603778789559032" />
-      <entry key="S10" value="8.977366407592346" />
-      <entry key="S30" value="15.071024044614362" />
-      <entry key="S60" value="19.035764106480837" />
-      <entry key="M2" value="28.443908150452256" />
-      <entry key="M5" value="63.8542690873712" />
-      <entry key="M10" value="100.71183769095158" />
-      <entry key="M15" value="119.96031918768112" />
-      <entry key="M30" value="144.50758748853792" />
-      <entry key="H1" value="159.262993636683" />
-      <entry key="H2" value="167.36642867908662" />
-      <entry key="H4" value="171.61463387096205" />
-      <entry key="D1" value="175.25937719592812" />
-      <entry key="W1" value="175.8939557936924" />
+      <entry key="MS100" value="7.403473864237618E-25" />
+      <entry key="MS500" value="1.5003921613279482E-5" />
+      <entry key="S2" value="0.07954717399328505" />
+      <entry key="S5" value="0.6096798357290187" />
+      <entry key="S10" value="1.6117567735362746" />
+      <entry key="S30" value="4.512022315641758" />
+      <entry key="S60" value="8.299347126982777" />
+      <entry key="M2" value="15.721503899247574" />
+      <entry key="M5" value="37.2429375592927" />
+      <entry key="M10" value="77.59058287772181" />
+      <entry key="M15" value="111.89073225126833" />
+      <entry key="M30" value="173.35573025718904" />
+      <entry key="H1" value="221.58240898995527" />
+      <entry key="H2" value="252.10641268699052" />
+      <entry key="H4" value="269.3221140651369" />
+      <entry key="D1" value="284.779937727515" />
+      <entry key="W1" value="287.53729314761836" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -103,6 +107,7 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Application.main.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.MCP Project settings loaded": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
@@ -130,8 +135,22 @@
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
+  <component name="QodanaHighlightedReportService">
+    <option name="localRunNotPublishedPersistedInfo">
+      <LocalReportPersistedInfo>
+        <option name="path" value="/private/var/folders/b9/2713jyls2jl1yq87cfjmbbb80000gn/T/qodana_output/qodana.sarif.json" />
+        <option name="reportGuid" value="d56bc6bb-591c-40fe-aa73-22889666bc18" />
+        <option name="reportName" value="assets-manager/qodana/2026-05-19" />
+      </LocalReportPersistedInfo>
+    </option>
+  </component>
   <component name="QodanaIsSelectedPersistenceService">
     <option name="selectedOrLoading" value="true" />
+  </component>
+  <component name="QodanaReportsService">
+    <option name="descriptions">
+      <ReportDescription localRun="true" path="/private/var/folders/b9/2713jyls2jl1yq87cfjmbbb80000gn/T/qodana_output/qodana.sarif.json" reportGuid="d56bc6bb-591c-40fe-aa73-22889666bc18" reportId="assets-manager/qodana/2026-05-19" />
+    </option>
   </component>
   <component name="RunManager">
     <configuration default="true" type="AppleRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" IS_LOCATION_SIMULATION_SUPPORTED="false" IS_LOCATION_SIMULATION_ALLOWED="true" APPLICATION_LANGUAGE="IDELaunchSchemeLanguageUseSystemLanguage" APPLICATION_REGION="" DEVELOPMENT_TEAM="" MAKE_ACTIVE="TRUE" SHOULD_DEBUG_EXTENSIONS="false">
@@ -156,7 +175,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1779171083329</updated>
-      <workItem from="1779171084359" duration="1150000" />
+      <workItem from="1779171084359" duration="2504000" />
     </task>
     <task id="LOCAL-00001" summary="Initial Commit: created the required classes. Added the required methods to Asset class.">
       <option name="closed" value="true" />
@@ -198,7 +217,23 @@
       <option name="project" value="LOCAL" />
       <updated>1779172189870</updated>
     </task>
-    <option name="localTasksCounter" value="6" />
+    <task id="LOCAL-00006" summary="6th Commit: added the constructor and all the setters and getters method for the class">
+      <option name="closed" value="true" />
+      <created>1779172485276</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1779172485276</updated>
+    </task>
+    <task id="LOCAL-00007" summary="7th Commit: added the overridden method in the Vehicle class.">
+      <option name="closed" value="true" />
+      <created>1779172531868</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1779172531868</updated>
+    </task>
+    <option name="localTasksCounter" value="8" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -210,6 +245,8 @@
     <MESSAGE value="3rd Commit: added all the getters and setters methods in the House class." />
     <MESSAGE value="4th Commit: added the overridden getValue method." />
     <MESSAGE value="5th Commit: added all the required properties in the Vehicle class." />
-    <option name="LAST_COMMIT_MESSAGE" value="5th Commit: added all the required properties in the Vehicle class." />
+    <MESSAGE value="6th Commit: added the constructor and all the setters and getters method for the class" />
+    <MESSAGE value="7th Commit: added the overridden method in the Vehicle class." />
+    <option name="LAST_COMMIT_MESSAGE" value="7th Commit: added the overridden method in the Vehicle class." />
   </component>
 </project>
