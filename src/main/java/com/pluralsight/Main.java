@@ -15,7 +15,7 @@ public class Main {
         int houseCounter = 1;
         int vehicleCounter = 1;
 
-        System.out.println("Asset Description: ");
+        System.out.println("\nAsset Description: ");
 
         for (Asset asset : assets) {
 
@@ -40,7 +40,7 @@ public class Main {
 
             counter++;
         }
-        System.out.println("Total assets: " + (counter - 1));
+        System.out.print("\nTotal assets: " + (counter - 1));
     }
 
     //my new improved addHouses() method to add new houses to the list of houses
