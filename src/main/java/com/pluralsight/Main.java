@@ -28,12 +28,14 @@ public class Main {
                         %s. %s
                            Acquired on:  %s
                            At a cost of: $%.2f
+                           Current Value: $%.2f
                            Address: %s
                         """
                         ,houseCounter
                         ,house.getDescription()
                         ,house.getDateAcquired()
                         ,house.getOriginalCost()
+                        ,house.getValue()
                         ,house.getAddress()
                 );
                 //houseCounter + ". " + house.getDescription() + " Acquired on " + house.getDateAcquired() + " At a cost of $"+ house.getOriginalCost()
@@ -50,12 +52,14 @@ public class Main {
                         %s. %s
                            Acquired on:  %s
                            At a cost of: $%.2f
+                           Current Value: $%.2f
                            Make/Model: %s
                         """
                         ,vehicleCounter
                         ,vehicle.getDescription()
                         ,vehicle.getDateAcquired()
                         ,vehicle.getOriginalCost()
+                        ,vehicle.getValue()
                         ,vehicle.getMakeModel()
                 );
                 //System.out.println(vehicleCounter + ". " + vehicle.getDescription() + " Acquired on " + vehicle.getDateAcquired() + " At a cost of $" + vehicle.getOriginalCost());
