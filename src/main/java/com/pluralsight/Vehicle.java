@@ -23,10 +23,31 @@ public class Vehicle extends Asset {
         int carAge;
         LocalDateTime now = LocalDateTime.now();
         carAge = now.getYear() - getYear();
+
         if (carAge >= 0 && carAge <= 3){
 
-
+            return this.originalCost - (this.originalCost * 0.03 * carAge);
         }
+        else if (carAge >= 4 && carAge <= 6){
+
+            return this.originalCost - (this.originalCost * 0.06 * carAge);
+        }
+        else if (carAge >= 7 && carAge <= 10){
+
+            return this.originalCost - (this.originalCost * 0.08 * carAge);
+        }
+        else if (carAge > 10){
+
+            return 1000.00;
+        }
+
+        if (this.odometer > 100000 &&
+                !this.makeModel.toLowerCase().contains("honda") &&
+                !this.makeModel.toLowerCase().contains("toyota")) {
+
+            return this.originalCost *= 0.75;
+        }
+
         return this.originalCost;
     }
 
