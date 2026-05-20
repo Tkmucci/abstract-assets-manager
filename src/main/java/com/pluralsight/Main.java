@@ -24,7 +24,19 @@ public class Main {
                 if ( houseCounter == 1) {
                     System.out.println("\nHouses");
                 }
-                System.out.println(houseCounter + ". " + house.getDescription() + " Acquired on " + house.getDateAcquired() + " At a cost of $"+ house.getOriginalCost());
+                System.out.printf("""
+                        %s. %s
+                           Acquired on:  %s
+                           At a cost of: $%.2f
+                           Address: %s
+                        """
+                        ,houseCounter
+                        ,house.getDescription()
+                        ,house.getDateAcquired()
+                        ,house.getOriginalCost()
+                        ,house.getAddress()
+                );
+                //houseCounter + ". " + house.getDescription() + " Acquired on " + house.getDateAcquired() + " At a cost of $"+ house.getOriginalCost()
                 houseCounter++;
 
             }
@@ -34,7 +46,19 @@ public class Main {
                 if ( vehicleCounter == 1) {
                     System.out.println("\nVehicles");
                 }
-                System.out.println(vehicleCounter + ". " + vehicle.getDescription() + " Acquired on " + vehicle.getDateAcquired() + " At a cost of $" + vehicle.getOriginalCost());
+                System.out.printf("""
+                        %s. %s
+                           Acquired on:  %s
+                           At a cost of: $%.2f
+                           Address: %s
+                        """
+                        ,vehicleCounter
+                        ,vehicle.getDescription()
+                        ,vehicle.getDateAcquired()
+                        ,vehicle.getOriginalCost()
+                        ,vehicle.getMakeModel()
+                );
+                //System.out.println(vehicleCounter + ". " + vehicle.getDescription() + " Acquired on " + vehicle.getDateAcquired() + " At a cost of $" + vehicle.getOriginalCost());
                 vehicleCounter++;
             }
 

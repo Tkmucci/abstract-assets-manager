@@ -7,7 +7,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="86bdd6f6-5f2e-4503-bfc6-dd2dd2e83aa0" name="Changes" comment="18th Commit: updated the get value in the Vehicle class to calculate the value based on the condition and lot size finished fully functional version with calculation for Honda and Toyota.">
+    <list default="true" id="86bdd6f6-5f2e-4503-bfc6-dd2dd2e83aa0" name="Changes" comment="19th Commit: updated the main class to display the required output for testing.">
       <change beforePath="$PROJECT_DIR$/src/main/java/com/pluralsight/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/pluralsight/Main.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -35,61 +35,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0400362421598467E-19" />
-      <entry key="MS500" value="1.5973853411316036E-4" />
-      <entry key="S2" value="0.11242228901909533" />
-      <entry key="S5" value="0.41722218811034534" />
-      <entry key="S10" value="0.6561656625467482" />
-      <entry key="S30" value="1.5356208439570054" />
-      <entry key="S60" value="3.127009416829374" />
-      <entry key="M2" value="6.680555017227839" />
-      <entry key="M5" value="19.384150039519174" />
-      <entry key="M10" value="39.762061421709916" />
-      <entry key="M15" value="59.59713780900282" />
-      <entry key="M30" value="111.0045906917475" />
-      <entry key="H1" value="172.62215913731868" />
-      <entry key="H2" value="229.88338265867324" />
-      <entry key="H4" value="299.47368967513063" />
-      <entry key="D1" value="508.269112996394" />
-      <entry key="W1" value="585.929262334767" />
+      <entry key="MS100" value="2.534032693273877E-286" />
+      <entry key="MS500" value="7.599104953854362E-58" />
+      <entry key="S2" value="5.250378473936838E-15" />
+      <entry key="S5" value="1.94122665605703E-6" />
+      <entry key="S10" value="0.0013933746074708839" />
+      <entry key="S30" value="0.12172376557590052" />
+      <entry key="S60" value="0.6300565805693308" />
+      <entry key="M2" value="2.5687451953337486" />
+      <entry key="M5" value="11.433920258608634" />
+      <entry key="M10" value="29.549040432223308" />
+      <entry key="M15" value="48.5674109273456" />
+      <entry key="M30" value="100.51541117349676" />
+      <entry key="H1" value="166.4225496640494" />
+      <entry key="H2" value="229.24700711277566" />
+      <entry key="H4" value="302.84605204097664" />
+      <entry key="D1" value="517.1068904298241" />
+      <entry key="W1" value="596.5731009461429" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000000098042923" />
-      <entry key="S2" value="1.0107519528954165" />
-      <entry key="S5" value="1.2176457298538585" />
-      <entry key="S10" value="1.6840415959704365" />
-      <entry key="S30" value="2.885375178882132" />
-      <entry key="S60" value="3.843754949637066" />
-      <entry key="M2" value="5.170518509674259" />
-      <entry key="M5" value="8.362770393631042" />
-      <entry key="M10" value="12.457963639758393" />
-      <entry key="M15" value="15.653651710207402" />
-      <entry key="M30" value="23.144897031457184" />
-      <entry key="H1" value="32.930513979626156" />
-      <entry key="H2" value="43.815016208589704" />
-      <entry key="H4" value="57.34208069894335" />
-      <entry key="D1" value="93.68203673123232" />
-      <entry key="W1" value="106.52906416762674" />
+      <entry key="MS500" value="1.000000193387784" />
+      <entry key="S2" value="1.0209704263004504" />
+      <entry key="S5" value="1.2131291749165858" />
+      <entry key="S10" value="1.4616591546160704" />
+      <entry key="S30" value="1.7740031346344223" />
+      <entry key="S60" value="1.9532517416658686" />
+      <entry key="M2" value="2.694127613874061" />
+      <entry key="M5" value="6.20915509738958" />
+      <entry key="M10" value="11.423581435458885" />
+      <entry key="M15" value="15.47370184972148" />
+      <entry key="M30" value="24.387970104265943" />
+      <entry key="H1" value="35.49524182784697" />
+      <entry key="H2" value="47.51856913524374" />
+      <entry key="H4" value="61.84203729830006" />
+      <entry key="D1" value="99.27667939097483" />
+      <entry key="W1" value="112.4633240745714" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.1147189530898437E-19" />
-      <entry key="MS500" value="1.8241187829480708E-4" />
-      <entry key="S2" value="0.18141838355040515" />
-      <entry key="S5" value="0.8581559719722484" />
-      <entry key="S10" value="1.7184097970896262" />
-      <entry key="S30" value="4.069192805723083" />
-      <entry key="S60" value="6.734824528729833" />
-      <entry key="M2" value="11.686804783020996" />
-      <entry key="M5" value="27.640617251909788" />
-      <entry key="M10" value="52.14067286048991" />
-      <entry key="M15" value="75.18358052685662" />
-      <entry key="M30" value="134.09878260252611" />
-      <entry key="H1" value="205.51643684549347" />
-      <entry key="H2" value="273.6744460575383" />
-      <entry key="H4" value="356.79998062611685" />
-      <entry key="D1" value="601.9466718934326" />
-      <entry key="W1" value="692.4575909926854" />
+      <entry key="MS100" value="7.227499802162161E-7" />
+      <entry key="MS500" value="0.059128604785578846" />
+      <entry key="S2" value="0.4996881327017652" />
+      <entry key="S5" value="0.8876591592091005" />
+      <entry key="S10" value="1.2353903255041814" />
+      <entry key="S30" value="1.7843404512178398" />
+      <entry key="S60" value="2.493734750056454" />
+      <entry key="M2" value="5.160587757876427" />
+      <entry key="M5" value="17.534451925058733" />
+      <entry key="M10" value="40.87861591233815" />
+      <entry key="M15" value="63.95903912933749" />
+      <entry key="M30" value="124.84144874563783" />
+      <entry key="H1" value="201.87426737966945" />
+      <entry key="H2" value="276.7372830802773" />
+      <entry key="H4" value="364.6698986656442" />
+      <entry key="D1" value="616.3786401250613" />
+      <entry key="W1" value="709.0356225932908" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -164,7 +164,7 @@
       <option name="presentableId" value="Default" />
       <updated>1779171083329</updated>
       <workItem from="1779171084359" duration="10987000" />
-      <workItem from="1779245433259" duration="1778000" />
+      <workItem from="1779245433259" duration="2383000" />
     </task>
     <task id="LOCAL-00001" summary="Initial Commit: created the required classes. Added the required methods to Asset class.">
       <option name="closed" value="true" />
@@ -326,7 +326,15 @@
       <option name="project" value="LOCAL" />
       <updated>1779246762407</updated>
     </task>
-    <option name="localTasksCounter" value="21" />
+    <task id="LOCAL-00021" summary="19th Commit: updated the main class to display the required output for testing.">
+      <option name="closed" value="true" />
+      <created>1779247499853</created>
+      <option name="number" value="00021" />
+      <option name="presentableId" value="LOCAL-00021" />
+      <option name="project" value="LOCAL" />
+      <updated>1779247499853</updated>
+    </task>
+    <option name="localTasksCounter" value="22" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -353,6 +361,7 @@
     <MESSAGE value="17th Commit: updated the get value in the House class to calculate the value based on the condition and lot size." />
     <MESSAGE value="18th Commit: updated the get value in the Vehicle class to calculate the value based on the condition and lot size but didnt get to finish it." />
     <MESSAGE value="18th Commit: updated the get value in the Vehicle class to calculate the value based on the condition and lot size finished fully functional version with calculation for Honda and Toyota." />
-    <option name="LAST_COMMIT_MESSAGE" value="18th Commit: updated the get value in the Vehicle class to calculate the value based on the condition and lot size finished fully functional version with calculation for Honda and Toyota." />
+    <MESSAGE value="19th Commit: updated the main class to display the required output for testing." />
+    <option name="LAST_COMMIT_MESSAGE" value="19th Commit: updated the main class to display the required output for testing." />
   </component>
 </project>
