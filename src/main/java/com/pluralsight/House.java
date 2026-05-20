@@ -20,6 +20,23 @@ public class House extends Asset{
     @Override
     public double getValue(){
 
+        if(condition == 1){
+
+            return (180 * this.squareFoot) + (0.25 * this.lotSize) ;
+        }
+        else if(condition == 2){
+
+            return (130 * this.squareFoot) + (0.25 * this.lotSize);
+        }
+        else if(condition == 3){
+
+            return (90 * this.squareFoot) + (0.25 * this.lotSize);
+        }
+        else if(condition == 4){
+
+            return (80 * this.squareFoot) + (0.25 * this.lotSize);
+        }
+
         return this.originalCost;
     }
 
