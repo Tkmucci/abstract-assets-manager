@@ -7,14 +7,18 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="86bdd6f6-5f2e-4503-bfc6-dd2dd2e83aa0" name="Changes" comment="21st Commit: updated my Vehicle Class with the right logic and calculation formula." />
+    <list default="true" id="86bdd6f6-5f2e-4503-bfc6-dd2dd2e83aa0" name="Changes" comment="24th Commit: final working project: with current value displayed.">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/pluralsight/Asset.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/pluralsight/Asset.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/pluralsight/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/pluralsight/Main.java" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="13" />
+    <option name="cachedIndexableFilesCount" value="14" />
     <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
   </component>
   <component name="FileTemplateManagerImpl">
@@ -33,61 +37,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000040375885537" />
-      <entry key="MS500" value="1.1122273202071675" />
-      <entry key="S2" value="2.833691000380431" />
-      <entry key="S5" value="6.623459811742112" />
-      <entry key="S10" value="10.872948971131809" />
-      <entry key="S30" value="17.498660550642246" />
-      <entry key="S60" value="21.01323678588228" />
-      <entry key="M2" value="26.420247927598503" />
-      <entry key="M5" value="41.77114191262779" />
-      <entry key="M10" value="62.29108048023157" />
-      <entry key="M15" value="81.54903950741297" />
-      <entry key="M30" value="134.80447734237757" />
-      <entry key="H1" value="207.1468819819731" />
-      <entry key="H2" value="279.03332874905146" />
-      <entry key="H4" value="359.5458684385395" />
-      <entry key="D1" value="583.3755079329435" />
-      <entry key="W1" value="665.9599808528314" />
+      <entry key="MS100" value="1.0000018990010635" />
+      <entry key="MS500" value="1.103276178641538" />
+      <entry key="S2" value="2.773363662683776" />
+      <entry key="S5" value="5.117310620229844" />
+      <entry key="S10" value="6.873768409342233" />
+      <entry key="S30" value="8.8783777443807" />
+      <entry key="S60" value="11.30194308741016" />
+      <entry key="M2" value="18.499096929032497" />
+      <entry key="M5" value="39.898057094905646" />
+      <entry key="M10" value="66.82960408352879" />
+      <entry key="M15" value="89.27431173587935" />
+      <entry key="M30" value="146.9141883294185" />
+      <entry key="H1" value="224.44551301616454" />
+      <entry key="H2" value="302.0615892482417" />
+      <entry key="H4" value="386.8343664763291" />
+      <entry key="D1" value="616.3012870075396" />
+      <entry key="W1" value="700.6221600516203" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="8.093681881139541E-128" />
-      <entry key="MS500" value="3.816200751622445E-26" />
-      <entry key="S2" value="4.624251908132253E-7" />
-      <entry key="S5" value="0.0037117040408009365" />
-      <entry key="S10" value="0.0826969362451607" />
-      <entry key="S30" value="0.8252763218036706" />
-      <entry key="S60" value="2.113603954793276" />
-      <entry key="M2" value="4.241724941801346" />
-      <entry key="M5" value="8.580873010730842" />
-      <entry key="M10" value="14.358469651275604" />
-      <entry key="M15" value="19.185093276658787" />
-      <entry key="M30" value="29.98934449865536" />
-      <entry key="H1" value="43.27852144966416" />
-      <entry key="H2" value="57.330973766613745" />
-      <entry key="H4" value="73.12425105788806" />
-      <entry key="D1" value="112.55797796573245" />
-      <entry key="W1" value="126.3473255040734" />
+      <entry key="MS100" value="4.540779419852069E-126" />
+      <entry key="MS500" value="8.539374909692438E-26" />
+      <entry key="S2" value="5.407628036350743E-7" />
+      <entry key="S5" value="0.003296154485659875" />
+      <entry key="S10" value="0.07473232199567324" />
+      <entry key="S30" value="0.804217557207242" />
+      <entry key="S60" value="1.5506788175302424" />
+      <entry key="M2" value="2.4872820794053245" />
+      <entry key="M5" value="5.768074302057815" />
+      <entry key="M10" value="11.500251801035773" />
+      <entry key="M15" value="16.60153941648467" />
+      <entry key="M30" value="28.306776374409107" />
+      <entry key="H1" value="42.77536068673908" />
+      <entry key="H2" value="57.96809351750351" />
+      <entry key="H4" value="74.6040468007706" />
+      <entry key="D1" value="115.16535395771977" />
+      <entry key="W1" value="129.28429601806852" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9794242796257051" />
-      <entry key="MS500" value="1.107795734616121" />
-      <entry key="S2" value="2.829943025369409" />
-      <entry key="S5" value="6.611362248394628" />
-      <entry key="S10" value="10.916569259547728" />
-      <entry key="S30" value="18.233265947047343" />
-      <entry key="S60" value="23.02299353136006" />
-      <entry key="M2" value="30.56879344906478" />
-      <entry key="M5" value="50.27815924588851" />
-      <entry key="M10" value="76.57877352864317" />
-      <entry key="M15" value="100.66599033211182" />
-      <entry key="M30" value="164.7353765853295" />
-      <entry key="H1" value="250.38123565574435" />
-      <entry key="H2" value="336.33453402349863" />
-      <entry key="H4" value="432.65078365344056" />
-      <entry key="D1" value="695.9282732053009" />
-      <entry key="W1" value="792.3064593677068" />
+      <entry key="MS100" value="0.9794221575071136" />
+      <entry key="MS500" value="1.098696915686583" />
+      <entry key="S2" value="2.770455932955875" />
+      <entry key="S5" value="5.117918186383811" />
+      <entry key="S10" value="6.939156637053421" />
+      <entry key="S30" value="9.64233032936775" />
+      <entry key="S60" value="12.803866010494103" />
+      <entry key="M2" value="20.937071922432867" />
+      <entry key="M5" value="45.614472304941785" />
+      <entry key="M10" value="78.27286755959082" />
+      <entry key="M15" value="105.817197444773" />
+      <entry key="M30" value="175.16633437812962" />
+      <entry key="H1" value="267.17759279457084" />
+      <entry key="H2" value="359.9997891440435" />
+      <entry key="H4" value="461.41880142281184" />
+      <entry key="D1" value="731.4613331868758" />
+      <entry key="W1" value="829.9055933156982" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -104,6 +108,7 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "Application.Main.executor": "Run",
     "Application.main.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
@@ -113,6 +118,7 @@
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.readMode.enableVisualFormatting": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "cidr.known.project.marker": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
@@ -120,6 +126,7 @@
     "git-widget-placeholder": "main",
     "junie.onboarding.icon.badge.shown": "true",
     "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/Users/takudzwamucherengi/pluralsight/Java_Projects/abstract-assets-manager",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
@@ -140,9 +147,10 @@
     </option>
   </component>
   <component name="RunManager">
-    <configuration default="true" type="Application" factoryName="Application">
+    <configuration default="true" type="AppleRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" IS_LOCATION_SIMULATION_SUPPORTED="false" IS_LOCATION_SIMULATION_ALLOWED="true" APPLICATION_LANGUAGE="IDELaunchSchemeLanguageUseSystemLanguage" APPLICATION_REGION="" DEVELOPMENT_TEAM="" MAKE_ACTIVE="TRUE" SHOULD_DEBUG_EXTENSIONS="false">
+      <embedded_app_extension_list />
       <method v="2">
-        <option name="Make" enabled="true" />
+        <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
       </method>
     </configuration>
   </component>
@@ -162,7 +170,8 @@
       <option name="presentableId" value="Default" />
       <updated>1779171083329</updated>
       <workItem from="1779171084359" duration="10987000" />
-      <workItem from="1779245433259" duration="3278000" />
+      <workItem from="1779245433259" duration="3634000" />
+      <workItem from="1779249156517" duration="305000" />
     </task>
     <task id="LOCAL-00001" summary="Initial Commit: created the required classes. Added the required methods to Asset class.">
       <option name="closed" value="true" />
@@ -348,14 +357,37 @@
       <option name="project" value="LOCAL" />
       <updated>1779248606917</updated>
     </task>
-    <option name="localTasksCounter" value="24" />
+    <task id="LOCAL-00024" summary="22nd Commit: updated my display logic in the main class for the vehicle output.">
+      <option name="closed" value="true" />
+      <created>1779248801463</created>
+      <option name="number" value="00024" />
+      <option name="presentableId" value="LOCAL-00024" />
+      <option name="project" value="LOCAL" />
+      <updated>1779248801463</updated>
+    </task>
+    <task id="LOCAL-00025" summary="23rd Commit: final working project">
+      <option name="closed" value="true" />
+      <created>1779248844058</created>
+      <option name="number" value="00025" />
+      <option name="presentableId" value="LOCAL-00025" />
+      <option name="project" value="LOCAL" />
+      <updated>1779248844058</updated>
+    </task>
+    <task id="LOCAL-00026" summary="24th Commit: final working project: with current value displayed.">
+      <option name="closed" value="true" />
+      <created>1779249038530</created>
+      <option name="number" value="00026" />
+      <option name="presentableId" value="LOCAL-00026" />
+      <option name="project" value="LOCAL" />
+      <updated>1779249038530</updated>
+    </task>
+    <option name="localTasksCounter" value="27" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Initial Commit: created the required classes. Added the required methods to Asset class." />
     <MESSAGE value="2nd Commit: added the constructure and properties to the House class." />
     <MESSAGE value="3rd Commit: added all the getters and setters methods in the House class." />
     <MESSAGE value="4th Commit: added the overridden getValue method." />
@@ -378,6 +410,9 @@
     <MESSAGE value="19th Commit: updated the main class to display the required output for testing." />
     <MESSAGE value="20th Commit: updated my main class to include new functionality of the instanceof for both the Vehicle and House. It displays formatted data in the required format." />
     <MESSAGE value="21st Commit: updated my Vehicle Class with the right logic and calculation formula." />
-    <option name="LAST_COMMIT_MESSAGE" value="21st Commit: updated my Vehicle Class with the right logic and calculation formula." />
+    <MESSAGE value="22nd Commit: updated my display logic in the main class for the vehicle output." />
+    <MESSAGE value="23rd Commit: final working project" />
+    <MESSAGE value="24th Commit: final working project: with current value displayed." />
+    <option name="LAST_COMMIT_MESSAGE" value="24th Commit: final working project: with current value displayed." />
   </component>
 </project>

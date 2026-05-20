@@ -1,6 +1,6 @@
 package com.pluralsight;
 
-public class Asset {
+public abstract class Asset {
 
     protected String description;
     protected String dateAcquired;

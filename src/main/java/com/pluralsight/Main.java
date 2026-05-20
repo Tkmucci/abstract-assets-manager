@@ -14,6 +14,7 @@ public class Main {
         int counter = 1;
         int houseCounter = 1;
         int vehicleCounter = 1;
+        double myNetworth = 0;
 
         System.out.println("\nAsset Description: ");
 
@@ -66,9 +67,16 @@ public class Main {
                 vehicleCounter++;
             }
 
+            myNetworth += asset.getValue();
             counter++;
         }
-        System.out.print("\nTotal assets: " + (counter - 1));
+        System.out.printf("""
+                \nTotal assets: %s
+                Net worth: $%.2f
+                """
+                ,counter - 1
+                ,myNetworth
+        );
 
 
     }
