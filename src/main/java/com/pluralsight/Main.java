@@ -50,7 +50,7 @@ public class Main {
                         %s. %s
                            Acquired on:  %s
                            At a cost of: $%.2f
-                           Address: %s
+                           Make/Model: %s
                         """
                         ,vehicleCounter
                         ,vehicle.getDescription()
