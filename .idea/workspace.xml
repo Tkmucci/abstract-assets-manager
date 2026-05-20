@@ -7,9 +7,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="86bdd6f6-5f2e-4503-bfc6-dd2dd2e83aa0" name="Changes" comment="24th Commit: final working project: with current value displayed.">
+    <list default="true" id="86bdd6f6-5f2e-4503-bfc6-dd2dd2e83aa0" name="Changes" comment="3rd Abstract Commit: created the cash class that extends Asset">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/pluralsight/Asset.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/pluralsight/Asset.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/pluralsight/Cash.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/pluralsight/Cash.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/com/pluralsight/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/pluralsight/Main.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -37,61 +37,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="7.978797625076562E-180" />
-      <entry key="MS500" value="2.833713245935217E-36" />
-      <entry key="S2" value="4.00452951899085E-9" />
-      <entry key="S5" value="0.001529288832898755" />
-      <entry key="S10" value="0.14903153642553008" />
-      <entry key="S30" value="4.431651136822003" />
-      <entry key="S60" value="11.385743192153315" />
-      <entry key="M2" value="20.41925247848961" />
-      <entry key="M5" value="41.43813964639655" />
-      <entry key="M10" value="70.72708914900349" />
-      <entry key="M15" value="95.33140981920066" />
-      <entry key="M30" value="156.8139423595109" />
-      <entry key="H1" value="239.26285823418434" />
-      <entry key="H2" value="322.38906493998985" />
-      <entry key="H4" value="411.33298136654" />
-      <entry key="D1" value="646.3089542090366" />
-      <entry key="W1" value="732.2986634262688" />
+      <entry key="MS100" value="4.013068294010959E-18" />
+      <entry key="MS500" value="3.31661690563707E-4" />
+      <entry key="S2" value="0.1349631103320072" />
+      <entry key="S5" value="0.4657426738861291" />
+      <entry key="S10" value="0.8835290227532067" />
+      <entry key="S30" value="2.542479671922931" />
+      <entry key="S60" value="6.016071429467414" />
+      <entry key="M2" value="14.49658662867265" />
+      <entry key="M5" value="38.275572476544795" />
+      <entry key="M10" value="70.81401503264428" />
+      <entry key="M15" value="97.66926144975073" />
+      <entry key="M30" value="162.9417614583892" />
+      <entry key="H1" value="249.62882670082942" />
+      <entry key="H2" value="337.2012359412464" />
+      <entry key="H4" value="429.480478110457" />
+      <entry key="D1" value="668.7844979592462" />
+      <entry key="W1" value="756.0522304125833" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0" />
-      <entry key="S10" value="1.0000000000082796" />
-      <entry key="S30" value="1.0003784849647035" />
-      <entry key="S60" value="1.039691697859514" />
-      <entry key="M2" value="1.4682201322833868" />
-      <entry key="M5" value="4.122920474925142" />
-      <entry key="M10" value="9.542823240040907" />
-      <entry key="M15" value="14.703911865207877" />
-      <entry key="M30" value="27.00643413585679" />
-      <entry key="H1" value="42.474618147460525" />
-      <entry key="H2" value="58.71446790073678" />
-      <entry key="H4" value="76.1504598469394" />
-      <entry key="D1" value="117.79171975878653" />
-      <entry key="W1" value="132.22440154259294" />
+      <entry key="MS500" value="1.0000504775005152" />
+      <entry key="S2" value="1.084289690752744" />
+      <entry key="S5" value="1.3718003413733562" />
+      <entry key="S10" value="1.6097543307538313" />
+      <entry key="S30" value="1.8492495046740371" />
+      <entry key="S60" value="1.9579133067966599" />
+      <entry key="M2" value="2.2367961216436534" />
+      <entry key="M5" value="4.100032008638892" />
+      <entry key="M10" value="8.828888706924829" />
+      <entry key="M15" value="13.7677652872768" />
+      <entry key="M30" value="26.162930120128284" />
+      <entry key="H1" value="42.17727518013677" />
+      <entry key="H2" value="59.10482774302036" />
+      <entry key="H4" value="77.09949279553467" />
+      <entry key="D1" value="119.51923641137972" />
+      <entry key="W1" value="134.18066347353636" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="4.2326716311181825E-6" />
-      <entry key="MS500" value="0.08420209855410564" />
-      <entry key="S2" value="0.5386798519587795" />
-      <entry key="S5" value="0.7823143226236501" />
-      <entry key="S10" value="1.0324204093858842" />
-      <entry key="S30" value="5.386383313938673" />
-      <entry key="S60" value="12.39382188027693" />
-      <entry key="M2" value="21.85825385270941" />
-      <entry key="M5" value="45.52461281432837" />
-      <entry key="M10" value="80.22410260325272" />
-      <entry key="M15" value="109.98507140037024" />
-      <entry key="M30" value="183.76966907000647" />
-      <entry key="H1" value="281.69538584215525" />
-      <entry key="H2" value="381.07373987130933" />
-      <entry key="H4" value="487.46368430146293" />
-      <entry key="D1" value="764.0952960933624" />
-      <entry key="W1" value="864.5221901563233" />
+      <entry key="MS100" value="2.172928154903138E-5" />
+      <entry key="MS500" value="0.11712120426796936" />
+      <entry key="S2" value="0.7559890905783131" />
+      <entry key="S5" value="1.5368611071295504" />
+      <entry key="S10" value="2.284565027288305" />
+      <entry key="S30" value="4.27850658837027" />
+      <entry key="S60" value="7.898493064142412" />
+      <entry key="M2" value="16.682003632308763" />
+      <entry key="M5" value="42.33525776210497" />
+      <entry key="M10" value="79.59855565947608" />
+      <entry key="M15" value="111.38893494297007" />
+      <entry key="M30" value="189.05529919215664" />
+      <entry key="H1" value="291.7642537734201" />
+      <entry key="H2" value="396.2760647930892" />
+      <entry key="H4" value="506.5599739033334" />
+      <entry key="D1" value="788.2982832793048" />
+      <entry key="W1" value="890.2320071213709" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -171,7 +171,7 @@
       <updated>1779171083329</updated>
       <workItem from="1779171084359" duration="10987000" />
       <workItem from="1779245433259" duration="3634000" />
-      <workItem from="1779249156517" duration="305000" />
+      <workItem from="1779249156517" duration="989000" />
     </task>
     <task id="LOCAL-00001" summary="Initial Commit: created the required classes. Added the required methods to Asset class.">
       <option name="closed" value="true" />
@@ -381,16 +381,37 @@
       <option name="project" value="LOCAL" />
       <updated>1779249038530</updated>
     </task>
-    <option name="localTasksCounter" value="27" />
+    <task id="LOCAL-00027" summary="Initial Abstract Commit: Made the Asset class an abstract class and added the net worth calculation in the main class.">
+      <option name="closed" value="true" />
+      <created>1779249525603</created>
+      <option name="number" value="00027" />
+      <option name="presentableId" value="LOCAL-00027" />
+      <option name="project" value="LOCAL" />
+      <updated>1779249525603</updated>
+    </task>
+    <task id="LOCAL-00028" summary="2nd Abstract Commit: made the getValue method abstract">
+      <option name="closed" value="true" />
+      <created>1779249642945</created>
+      <option name="number" value="00028" />
+      <option name="presentableId" value="LOCAL-00028" />
+      <option name="project" value="LOCAL" />
+      <updated>1779249642945</updated>
+    </task>
+    <task id="LOCAL-00029" summary="3rd Abstract Commit: created the cash class that extends Asset">
+      <option name="closed" value="true" />
+      <created>1779249727548</created>
+      <option name="number" value="00029" />
+      <option name="presentableId" value="LOCAL-00029" />
+      <option name="project" value="LOCAL" />
+      <updated>1779249727548</updated>
+    </task>
+    <option name="localTasksCounter" value="30" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="2nd Commit: added the constructure and properties to the House class." />
-    <MESSAGE value="3rd Commit: added all the getters and setters methods in the House class." />
-    <MESSAGE value="4th Commit: added the overridden getValue method." />
     <MESSAGE value="5th Commit: added all the required properties in the Vehicle class." />
     <MESSAGE value="6th Commit: added the constructor and all the setters and getters method for the class" />
     <MESSAGE value="7th Commit: added the overridden method in the Vehicle class." />
@@ -413,6 +434,9 @@
     <MESSAGE value="22nd Commit: updated my display logic in the main class for the vehicle output." />
     <MESSAGE value="23rd Commit: final working project" />
     <MESSAGE value="24th Commit: final working project: with current value displayed." />
-    <option name="LAST_COMMIT_MESSAGE" value="24th Commit: final working project: with current value displayed." />
+    <MESSAGE value="Initial Abstract Commit: Made the Asset class an abstract class and added the net worth calculation in the main class." />
+    <MESSAGE value="2nd Abstract Commit: made the getValue method abstract" />
+    <MESSAGE value="3rd Abstract Commit: created the cash class that extends Asset" />
+    <option name="LAST_COMMIT_MESSAGE" value="3rd Abstract Commit: created the cash class that extends Asset" />
   </component>
 </project>

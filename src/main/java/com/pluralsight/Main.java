@@ -10,10 +10,12 @@ public class Main {
 
         addHouses();
         addVehicles();
+        addCash();
 
         int counter = 1;
         int houseCounter = 1;
         int vehicleCounter = 1;
+        int cashCounter = 1;
         double myNetworth = 0;
 
         System.out.println("\nAsset Description: ");
@@ -65,6 +67,22 @@ public class Main {
                 );
                 //System.out.println(vehicleCounter + ". " + vehicle.getDescription() + " Acquired on " + vehicle.getDateAcquired() + " At a cost of $" + vehicle.getOriginalCost());
                 vehicleCounter++;
+            }
+            if (asset instanceof Cash cash) {
+
+                System.out.println("\nCash Entries");
+
+                System.out.printf("""
+                        %s. %s
+                           Acquired on:  %s
+                           Current Value: $%.2f
+                        """
+                        ,cashCounter
+                        ,cash.getDescription()
+                        ,cash.getDateAcquired()
+                        ,cash.getValue()
+                );
+
             }
 
             myNetworth += asset.getValue();
@@ -133,6 +151,17 @@ public class Main {
 
         assets.add(myVehicle);
         assets.add(myVehicle2);
+    }
+
+    static void addCash() {
+
+        Cash money = new Cash(
+                "Cash in my coat",
+                "01-17-2002",
+                95000
+        );
+
+        assets.add(money);
     }
 
 }
