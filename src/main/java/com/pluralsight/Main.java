@@ -41,6 +41,8 @@ public class Main {
             counter++;
         }
         System.out.print("\nTotal assets: " + (counter - 1));
+
+
     }
 
     //my new improved addHouses() method to add new houses to the list of houses
@@ -60,15 +62,17 @@ public class Main {
         House myHouse2 = new House(
                 "Beach House",
                 "01-02-2025",
-                255789.99,
+                475215.99,
                 "123 Main St, Houston, TX, 89975",
-                1,
+                4,
                 2700,
                 12
         );
 
         assets.add(myHouse);
         assets.add(myHouse2);
+        System.out.println(myHouse.getValue());
+        System.out.println(myHouse2.getValue());
     }
 
     //my new improved addVehicle() method to add new vehicle to the list of vehicles
