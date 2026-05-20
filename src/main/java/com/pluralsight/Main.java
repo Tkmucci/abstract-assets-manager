@@ -19,22 +19,22 @@ public class Main {
 
         for (Asset asset : assets) {
 
-            if (asset instanceof House) {
+            if (asset instanceof House house) {
 
                 if ( houseCounter == 1) {
                     System.out.println("\nHouses");
                 }
-                System.out.println(houseCounter + ". " + asset.getDescription());
+                System.out.println(houseCounter + ". " + house.getDescription() + " Acquired on " + house.getDateAcquired() + " At a cost of $"+ house.getOriginalCost());
                 houseCounter++;
 
             }
 
-            if (asset instanceof Vehicle) {
+            if (asset instanceof Vehicle vehicle) {
 
                 if ( vehicleCounter == 1) {
                     System.out.println("\nVehicles");
                 }
-                System.out.println(vehicleCounter + ". " + asset.getDescription());
+                System.out.println(vehicleCounter + ". " + vehicle.getDescription() + " Acquired on " + vehicle.getDateAcquired() + " At a cost of $" + vehicle.getOriginalCost());
                 vehicleCounter++;
             }
 
@@ -71,8 +71,6 @@ public class Main {
 
         assets.add(myHouse);
         assets.add(myHouse2);
-        System.out.println(myHouse.getValue());
-        System.out.println(myHouse2.getValue());
     }
 
     //my new improved addVehicle() method to add new vehicle to the list of vehicles
