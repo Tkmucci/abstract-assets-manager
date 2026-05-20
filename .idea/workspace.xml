@@ -7,9 +7,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="86bdd6f6-5f2e-4503-bfc6-dd2dd2e83aa0" name="Changes" comment="19th Commit: updated the main class to display the required output for testing.">
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/pluralsight/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/pluralsight/Main.java" afterDir="false" />
-    </list>
+    <list default="true" id="86bdd6f6-5f2e-4503-bfc6-dd2dd2e83aa0" name="Changes" comment="20th Commit: updated my main class to include new functionality of the instanceof for both the Vehicle and House. It displays formatted data in the required format." />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -35,61 +33,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="2.534032693273877E-286" />
-      <entry key="MS500" value="7.599104953854362E-58" />
-      <entry key="S2" value="5.250378473936838E-15" />
-      <entry key="S5" value="1.94122665605703E-6" />
-      <entry key="S10" value="0.0013933746074708839" />
-      <entry key="S30" value="0.12172376557590052" />
-      <entry key="S60" value="0.6300565805693308" />
-      <entry key="M2" value="2.5687451953337486" />
-      <entry key="M5" value="11.433920258608634" />
-      <entry key="M10" value="29.549040432223308" />
-      <entry key="M15" value="48.5674109273456" />
-      <entry key="M30" value="100.51541117349676" />
-      <entry key="H1" value="166.4225496640494" />
-      <entry key="H2" value="229.24700711277566" />
-      <entry key="H4" value="302.84605204097664" />
-      <entry key="D1" value="517.1068904298241" />
-      <entry key="W1" value="596.5731009461429" />
+      <entry key="MS100" value="1.000007439816375" />
+      <entry key="MS500" value="1.1581416700703477" />
+      <entry key="S2" value="3.130264365644374" />
+      <entry key="S5" value="6.723213209190121" />
+      <entry key="S10" value="10.841321919868896" />
+      <entry key="S30" value="20.900523528517258" />
+      <entry key="S60" value="27.8045081202253" />
+      <entry key="M2" value="33.21799299426256" />
+      <entry key="M5" value="41.24673732528755" />
+      <entry key="M10" value="56.561343101207584" />
+      <entry key="M15" value="74.01785615173007" />
+      <entry key="M30" value="124.89022717810093" />
+      <entry key="H1" value="193.15442521083244" />
+      <entry key="H2" value="259.9772157965696" />
+      <entry key="H4" value="336.6834460724677" />
+      <entry key="D1" value="555.3463768637473" />
+      <entry key="W1" value="636.2827786357296" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.000000193387784" />
-      <entry key="S2" value="1.0209704263004504" />
-      <entry key="S5" value="1.2131291749165858" />
-      <entry key="S10" value="1.4616591546160704" />
-      <entry key="S30" value="1.7740031346344223" />
-      <entry key="S60" value="1.9532517416658686" />
-      <entry key="M2" value="2.694127613874061" />
-      <entry key="M5" value="6.20915509738958" />
-      <entry key="M10" value="11.423581435458885" />
-      <entry key="M15" value="15.47370184972148" />
-      <entry key="M30" value="24.387970104265943" />
-      <entry key="H1" value="35.49524182784697" />
-      <entry key="H2" value="47.51856913524374" />
-      <entry key="H4" value="61.84203729830006" />
-      <entry key="D1" value="99.27667939097483" />
-      <entry key="W1" value="112.4633240745714" />
+      <entry key="MS100" value="7.7339534E-317" />
+      <entry key="MS500" value="5.9934972560515044E-64" />
+      <entry key="S2" value="1.5724610743550503E-16" />
+      <entry key="S5" value="5.530251702310808E-7" />
+      <entry key="S10" value="0.0010846590202401513" />
+      <entry key="S30" value="0.23983235152259416" />
+      <entry key="S60" value="1.06176101264386" />
+      <entry key="M2" value="2.4946764691049634" />
+      <entry key="M5" value="5.968040771315821" />
+      <entry key="M10" value="11.269776990878766" />
+      <entry key="M15" value="15.667874052230369" />
+      <entry key="M30" value="25.46553605825822" />
+      <entry key="H1" value="37.59029849427268" />
+      <entry key="H2" value="50.55838210953174" />
+      <entry key="H4" value="65.56394098968886" />
+      <entry key="D1" value="103.93525649760701" />
+      <entry key="W1" value="117.40809770741387" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="7.227499802162161E-7" />
-      <entry key="MS500" value="0.059128604785578846" />
-      <entry key="S2" value="0.4996881327017652" />
-      <entry key="S5" value="0.8876591592091005" />
-      <entry key="S10" value="1.2353903255041814" />
-      <entry key="S30" value="1.7843404512178398" />
-      <entry key="S60" value="2.493734750056454" />
-      <entry key="M2" value="5.160587757876427" />
-      <entry key="M5" value="17.534451925058733" />
-      <entry key="M10" value="40.87861591233815" />
-      <entry key="M15" value="63.95903912933749" />
-      <entry key="M30" value="124.84144874563783" />
-      <entry key="H1" value="201.87426737966945" />
-      <entry key="H2" value="276.7372830802773" />
-      <entry key="H4" value="364.6698986656442" />
-      <entry key="D1" value="616.3786401250613" />
-      <entry key="W1" value="709.0356225932908" />
+      <entry key="MS100" value="0.9726622848015989" />
+      <entry key="MS500" value="1.1521584183992704" />
+      <entry key="S2" value="3.127088987065887" />
+      <entry key="S5" value="6.720575634911682" />
+      <entry key="S10" value="10.840191162001034" />
+      <entry key="S30" value="21.131576276077368" />
+      <entry key="S60" value="28.847272702637405" />
+      <entry key="M2" value="35.6836136958085" />
+      <entry key="M5" value="47.16067869997694" />
+      <entry key="M10" value="67.76563687807953" />
+      <entry key="M15" value="89.62096722326118" />
+      <entry key="M30" value="150.300229776208" />
+      <entry key="H1" value="230.70310910894418" />
+      <entry key="H2" value="310.5076766451095" />
+      <entry key="H4" value="402.2291820979899" />
+      <entry key="D1" value="659.2766565724787" />
+      <entry key="W1" value="753.6900651850942" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -164,7 +162,7 @@
       <option name="presentableId" value="Default" />
       <updated>1779171083329</updated>
       <workItem from="1779171084359" duration="10987000" />
-      <workItem from="1779245433259" duration="2383000" />
+      <workItem from="1779245433259" duration="2743000" />
     </task>
     <task id="LOCAL-00001" summary="Initial Commit: created the required classes. Added the required methods to Asset class.">
       <option name="closed" value="true" />
@@ -334,7 +332,15 @@
       <option name="project" value="LOCAL" />
       <updated>1779247499853</updated>
     </task>
-    <option name="localTasksCounter" value="22" />
+    <task id="LOCAL-00022" summary="20th Commit: updated my main class to include new functionality of the instanceof for both the Vehicle and House. It displays formatted data in the required format.">
+      <option name="closed" value="true" />
+      <created>1779248164424</created>
+      <option name="number" value="00022" />
+      <option name="presentableId" value="LOCAL-00022" />
+      <option name="project" value="LOCAL" />
+      <updated>1779248164424</updated>
+    </task>
+    <option name="localTasksCounter" value="23" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -362,6 +368,7 @@
     <MESSAGE value="18th Commit: updated the get value in the Vehicle class to calculate the value based on the condition and lot size but didnt get to finish it." />
     <MESSAGE value="18th Commit: updated the get value in the Vehicle class to calculate the value based on the condition and lot size finished fully functional version with calculation for Honda and Toyota." />
     <MESSAGE value="19th Commit: updated the main class to display the required output for testing." />
-    <option name="LAST_COMMIT_MESSAGE" value="19th Commit: updated the main class to display the required output for testing." />
+    <MESSAGE value="20th Commit: updated my main class to include new functionality of the instanceof for both the Vehicle and House. It displays formatted data in the required format." />
+    <option name="LAST_COMMIT_MESSAGE" value="20th Commit: updated my main class to include new functionality of the instanceof for both the Vehicle and House. It displays formatted data in the required format." />
   </component>
 </project>
