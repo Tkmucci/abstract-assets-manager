@@ -12,11 +12,7 @@ public abstract class Asset {
         this.originalCost = originalCost;
     }
 
-    public double getValue(){
-
-        return originalCost;
-    }
-
+    public abstract double getValue();
     public String getDescription() {
         return description;
     }
